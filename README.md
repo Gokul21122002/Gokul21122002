@@ -19,7 +19,7 @@
 
 ## 🧑‍💻 About Me
 
-<img align="right" width="350" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+<img align="right" width="380" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif">
 
 ```python
 class GokulS:
@@ -27,7 +27,7 @@ class GokulS:
         self.name             = "Gokul S"
         self.role             = "Data Analyst"
         self.location         = "Chennai, Tamil Nadu, India"
-        self.degree           = "MBA - Data Analytics (Pursuing, 2025–2027)"
+        self.degree           = "MBA - Data Analytics (Pursuing, 2025-2027)"
         self.stack            = [
             "Python", "SQL", "Power BI",
             "Tableau", "Excel"
@@ -41,7 +41,10 @@ class GokulS:
             "Tableau Storytelling",
             "Machine Learning Foundations"
         ]
-        self.fun_fact = "I can find a trend in a dataset faster than I find my charger 🔌"
+        self.fun_fact = (
+            "I can find a trend in a dataset faster "
+            "than I find my charger"
+        )
 
     def motto(self):
         return "Data is only powerful when it tells a story."
@@ -176,11 +179,33 @@ print(me.motto())
 
 | Degree | Institution | Year | Score |
 |---|---|---|---|
-| MBA - Data Analytics *(Pursuing)* | University of Madras, Chennai | 2025 – 2027 | In Progress |
-| B.Com General | Patrician College of Arts and Science, Adyar, Chennai | 2020 – 2023 | Completed |
+| MBA - Data Analytics *(Pursuing)* | University of Madras, Chennai | 2025 - 2027 | In Progress |
+| B.Com General | Patrician College of Arts and Science, Adyar, Chennai | 2020 - 2023 | Completed |
 
 </div>
 
 ---
 
 ## 🌱 Currently Learning
+
+```
+📊 Data Visualization     -> Advanced Power BI, Tableau Storytelling, Dashboard UX
+🐍 Python for Analytics   -> Advanced Pandas, Automation Scripts, Data Pipelines
+🗄️ SQL                    -> Window Functions, Query Optimization, Stored Procedures
+🤖 Predictive Analytics   -> Machine Learning Foundations, Regression & Classification
+```
+
+---
+
+<div align="center">
+
+### 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gokul2112)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:gokulsugumar2112@gmail.com)
+
+*"Data is only powerful when it tells a story."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+
+</div>
